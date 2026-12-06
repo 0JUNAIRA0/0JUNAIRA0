@@ -69,8 +69,6 @@ echo "Hello, World. Access granted."
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=0JUNAIRA0&show_icons=true&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ff9c&icon_color=00ff9c&text_color=c9d1d9" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=0JUNAIRA0&layout=compact&theme=radical&hide_border=true&bg_color=0d1117&title_color=00ff9c&text_color=c9d1d9" alt="top langs" />
 
 <br/>
 
