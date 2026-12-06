@@ -37,7 +37,7 @@ echo "Hello, World. Access granted."
 
 <div align="center">
 
-<img src="https://metrics.lecoq.io/0JUNAIRA0?template=classic&base=header,activity,community,repositories,metadata&base.indepth=true&languages=1&languages.limit=8&isocalendar=1&isocalendar.duration=half-year&config.timezone=Asia%2FSeoul" alt="GitHub metrics" width="100%" />
+<img src="https://metrics.lecoq.io/0JUNAIRA0?template=classic&base=header,activity,community,repositories,metadata&base.indepth=true&languages=1&languages.limit=8&isocalendar=1&isocalendar.duration=half-year&config.timezone=Asia%2FDhaka" alt="GitHub metrics" width="100%" />
 
 </div>
 
