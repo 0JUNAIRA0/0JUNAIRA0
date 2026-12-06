@@ -23,7 +23,7 @@
 # ─────────────────────────────────────────────
 #   USER      : Junaira Islam  (0JUNAIRA0)
 #   ROLE      : Developer · Builder · Learner
-#   FOCUS     : Web apps, OS internals, NLP/chatbots
+#   FOCUS     : Web apps, OS internals, NLP , CyberSecurity
 #   CURRENTLY : Building civicpulse (smart city platform)
 #   MOTTO     : "Problem never lasts."
 # ─────────────────────────────────────────────
