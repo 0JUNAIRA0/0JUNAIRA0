@@ -37,7 +37,7 @@ echo "Hello, World. Access granted."
 
 <div align="center">
 
-<img src="https://metrics.lecoq.io/0JUNAIRA0?template=classic&base=header,activity,community,repositories,metadata&base.indepth=true&languages=1&languages.limit=8&isocalendar=1&isocalendar.duration=half-year&config.timezone=Asia%2FDhaka" alt="GitHub metrics" width="100%" />
+<img src="https://raw.githubusercontent.com/0JUNAIRA0/0JUNAIRA0/main/github-metrics.svg" alt="GitHub metrics" width="100%" />
 
 </div>
 
@@ -75,6 +75,16 @@ echo "Hello, World. Access granted."
 <br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=0JUNAIRA0&theme=dark&hide_border=true&background=0d1117&ring=00ff9c&fire=00ff9c&currStreakLabel=00ff9c" alt="streak" />
+
+</div>
+
+---
+
+## `> tail -f contributions.log`
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/0JUNAIRA0/0JUNAIRA0/output/github-snake-dark.svg" alt="snake animation" width="100%" />
 
 </div>
 
